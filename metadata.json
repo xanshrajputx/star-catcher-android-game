@@ -1,0 +1,6 @@
+{
+  "name": "Star Catcher",
+  "description": "Catch falling stars in a glowing cosmic basket before they slip away. A fast, vibrant dark purple and blue 2D arcade game with touch controls, sound effects, and saved high scores.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

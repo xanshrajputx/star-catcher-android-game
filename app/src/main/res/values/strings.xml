@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Star Catcher</string>
+    <string name="game_title_top">STAR</string>
+    <string name="game_title_bottom">CATCHER</string>
+    <string name="start_subtitle">Slide the basket to catch falling stars before you run out of lives.</string>
+    <string name="play_button">PLAY</string>
+    <string name="resume_button">RESUME</string>
+    <string name="restart_button">RESTART</string>
+    <string name="play_again_button">PLAY AGAIN</string>
+    <string name="menu_button">MENU</string>
+    <string name="paused_title">PAUSED</string>
+    <string name="paused_subtitle">Take a breath — the stars will wait.</string>
+    <string name="game_over_title">GAME OVER</string>
+    <string name="new_best_badge">NEW BEST!</string>
+    <string name="score_label">SCORE</string>
+    <string name="best_label">BEST</string>
+    <string name="best_prefix">BEST %1$d</string>
+    <string name="touch_hint">Drag anywhere or hold arrows</string>
+    <string name="stars_caught_label">STARS</string>
+    <string name="max_streak_label">STREAK</string>
+    <string name="level_label">LVL %1$d</string>
+    <string name="cd_pause">Pause game</string>
+    <string name="cd_mute">Mute sound effects</string>
+    <string name="cd_unmute">Unmute sound effects</string>
+    <string name="cd_move_left">Move basket left</string>
+    <string name="cd_move_right">Move basket right</string>
+    <string name="cd_life_active">Active life</string>
+    <string name="cd_life_lost">Lost life</string>
+    <string name="cd_star_icon">Star</string>
+    <string name="cd_trophy_icon">Best score trophy</string>
+    <string name="cd_backdrop">Cosmic purple and blue night sky backdrop</string>
+    <string name="cd_app_emblem">Star Catcher emblem</string>
+</resources>
